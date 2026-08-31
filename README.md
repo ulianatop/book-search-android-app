@@ -26,11 +26,11 @@ The course provided the project structure and requirements, while I implemented 
 
 ### Book Search
 
-![Book search results](assets/book-search.png)
+<img src="assets/book-search.png" width="320" alt="Book search results">
 
 ### Book Details
 
-![Book details](assets/book-detail.png)
+<img src="assets/book-detail.png" width="320" alt="Book details">
 
 ## How to Run Locally
 
