@@ -2,9 +2,15 @@
 
 This is an Android mobile app coursework project for searching books by title or author. The app connects to the Open Library API, displays matching books in a scrollable list, and lets users open a detail screen for a selected book.
 
-## My Work
+## My Contributions
 
-My work included implementing the search flow, working with API data, and displaying book results in a readable list with covers, titles, and authors.
+* Implemented book search by title or author
+* Connected the app to the Open Library API using Retrofit and Gson
+* Built the search results list using RecyclerView
+* Added book cover loading with Glide
+* Implemented the book detail screen
+
+The course provided the project structure and requirements, while I implemented the required app functionality.
 
 ## Technologies Used
 
@@ -15,6 +21,16 @@ My work included implementing the search flow, working with API data, and displa
 - Gson
 - RecyclerView
 - Glide
+
+## Screenshots
+
+### Book Search
+
+![Book search results](assets/book-search.png)
+
+### Book Details
+
+![Book details](assets/book-detail.png)
 
 ## How to Run Locally
 
